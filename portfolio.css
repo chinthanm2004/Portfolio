@@ -1,0 +1,438 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333333;
+  line-height: 1.5;
+  max-width: 820px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding-bottom: 40px;
+  border-top: 20px solid #e69128;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  padding: 25px 20px;
+}
+
+.photo img {
+  width: 120px;
+  height: 140px;
+  object-fit: cover;
+  border: 1px solid #dddddd;
+}
+
+.headsection h1 {
+  color: #e69128;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.contact {
+  list-style: none;
+}
+
+.contact li {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.main {
+  padding: 0 20px;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.leftcolumn {
+  width: 100%;
+  border-top: 4px solid #e69128;
+  padding-top: 8px;
+}
+
+.leftcolumn h2 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #222222;
+  letter-spacing: 0.5px;
+}
+
+.rightcolumn {
+  width: 100%;
+  border-top: 1px solid #e69128;
+  padding-top: 8px;
+  font-size: 14px;
+}
+
+.skills {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.skills ul,
+.job ul {
+  padding-left: 18px;
+}
+
+.skills li,
+.job li {
+  margin-bottom: 5px;
+}
+
+.job h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #222222;
+  text-transform: uppercase;
+}
+
+.job .date {
+  font-weight: 400;
+}
+
+.job .company {
+  font-weight: 700;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.dashedline {
+  border: none;
+  border-top: 1.5px dashed #333333;
+  margin: 18px 0;
+}
+
+.rightcolumn p {
+  margin-bottom: 6px;
+}
+
+.lang {
+  margin-bottom: 12px;
+}
+
+.language {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.langbox {
+  width: 100%;
+}
+
+.langheader {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.level {
+  font-size: 13px;
+  color: #444444;
+}
+
+.users-section {
+  border-top: 4px solid #e69128;
+  padding-top: 10px;
+  margin-bottom: 24px;
+}
+
+.users-section h2 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #222222;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.users-status {
+  font-size: 13px;
+  color: #666666;
+  margin-bottom: 12px;
+}
+
+.users-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.user-card {
+  border: 1px solid #e5e5e5;
+  border-left: 3px solid #e69128;
+  padding: 10px 12px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+
+.user-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #222222;
+  margin-bottom: 2px;
+}
+
+.user-email,
+.user-company {
+  font-size: 13px;
+  color: #555555;
+  margin-bottom: 2px;
+}
+
+.contact-btn-wrapper {
+  text-align: center;
+  margin-top: 35px;
+}
+
+.contact-btn {
+  background-color: #e69128;
+  color: #ffffff;
+  border: none;
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 4px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.contact-btn:hover {
+  background-color: #cf7d19;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #ffffff;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  overflow-y: auto;
+}
+
+.modal-content {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 520px;
+  padding: 20px;
+  border-top: 6px solid #e69128;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #666666;
+  background: none;
+  border: none;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.close-btn:hover {
+  color: #222222;
+}
+
+.modal-content h2 {
+  color: #e69128;
+  margin-bottom: 20px;
+  font-size: 22px;
+  text-transform: uppercase;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333333;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.form-group input.invalid {
+  border-color: #c62828;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #e69128;
+}
+
+.error-msg {
+  display: block;
+  min-height: 16px;
+  font-size: 12px;
+  color: #c62828;
+  margin-top: 4px;
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: #e69128;
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 4px;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.submit-btn:hover {
+  background-color: #cf7d19;
+}
+
+.form-success {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #2e7d32;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  body {
+    margin: 30px auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding-bottom: 50px;
+    border-top: 24px solid #e69128;
+  }
+
+  header {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+    gap: 35px;
+    padding: 35px 45px 30px 45px;
+  }
+
+  .photo img {
+    width: 135px;
+    height: 155px;
+  }
+
+  .headsection h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+  }
+
+  .contact li {
+    margin-bottom: 8px;
+  }
+
+  .main {
+    padding: 0 45px;
+  }
+
+  .row {
+    flex-direction: row;
+    gap: 30px;
+    margin-bottom: 28px;
+  }
+
+  .leftcolumn {
+    width: 165px;
+    flex-shrink: 0;
+  }
+
+  .rightcolumn {
+    flex: 1;
+  }
+
+  .skills {
+    flex-direction: row;
+    gap: 60px;
+  }
+
+  .language {
+    flex-direction: row;
+    gap: 25px;
+  }
+
+  .langbox {
+    flex: 1;
+  }
+
+  .users-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1080px) {
+  body {
+    max-width: 960px;
+    margin: 40px auto;
+    padding-bottom: 60px;
+  }
+
+  header {
+    padding: 45px 60px 35px 60px;
+    gap: 45px;
+  }
+
+  .photo img {
+    width: 150px;
+    height: 175px;
+  }
+
+  .headsection h1 {
+    font-size: 36px;
+  }
+
+  .main {
+    padding: 0 60px;
+  }
+
+  .leftcolumn {
+    width: 200px;
+  }
+
+  .rightcolumn,
+  .contact li,
+  .langheader {
+    font-size: 15px;
+  }
+}
