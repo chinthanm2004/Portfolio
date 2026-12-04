@@ -7,14 +7,18 @@
   <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
-  <header>
-    <div class="photo">
-      <img src="https://media.istockphoto.com/id/2171382633/vector/user-profile-icon-anonymous-person-symbol-blank-avatar-graphic-vector-illustration.jpg?s=612x612&w=0&k=20&c=ZwOF6NfOR0zhYC44xOX06ryIPAUhDvAajrPsaZ6v1-w=" alt="Profile Photo">
-    </div>
-    
-    <div class="headsection">
+  <section id="usersSection">
+    <h2>AVAILABLE USERS</h2>
+    <p id="usersStatus">Loading users...</p>
+    <div id="usersList"></div>
+  </section>
+
+  <header id="pageHeader">
+    <img id="profilePhoto" src="https://media.istockphoto.com/id/2171382633/vector/user-profile-icon-anonymous-person-symbol-blank-avatar-graphic-vector-illustration.jpg?s=612x612&w=0&k=20&c=ZwOF6NfOR0zhYC44xOX06ryIPAUhDvAajrPsaZ6v1-w=" alt="Profile Photo">
+
+    <div id="headSection">
       <h1 id="profileName">Chinthan M</h1>
-      <ul class="contact">
+      <ul id="contactList">
         <li id="profileAddress">Bengaluru, India 560016</li>
         <li id="profilePhone">+91 9876543210</li>
         <li id="profileEmail">chinthan.m@alshaya.com</li>
@@ -22,7 +26,7 @@
     </div>
   </header>
 
-  <main class="main">
+  <main id="mainContent">
     <section class="row">
       <div class="leftcolumn">
         <h2>SUMMARY</h2>
@@ -39,7 +43,7 @@
         <h2>SKILLS</h2>
       </div>
       <div class="rightcolumn">
-        <div class="skills">
+        <div id="skillsBox">
           <ul>
             <li>Designer</li>
             <li>Tester</li>
@@ -68,7 +72,7 @@
           </ul>
         </div>
 
-        <hr class="dashedline">
+        <hr id="dashedLine">
 
         <div class="job">
           <h3>Tester, <span class="date">09/2024 - 11/2025</span></h3>
@@ -98,9 +102,9 @@
         <h2>LANGUAGES</h2>
       </div>
       <div class="rightcolumn">
-        <p class="lang"><strong>Malayalam:</strong> Native speaker</p>
+        <p id="nativeLang"><strong>Malayalam:</strong> Native speaker</p>
 
-        <div class="language">
+        <div id="languageBox">
           <div class="langbox">
             <div class="langheader">
               <span>English:</span>
@@ -120,20 +124,14 @@
       </div>
     </section>
 
-    <section class="users-section">
-      <h2>AVAILABLE USERS</h2>
-      <p id="usersStatus" class="users-status">Loading users...</p>
-      <div id="usersList" class="users-grid"></div>
-    </section>
-
-    <div class="contact-btn-wrapper">
-      <button id="open" class="contact-btn" type="button">Contact Me</button>
+    <div id="contactBtnWrapper">
+      <button id="openModalBtn" type="button">Contact Me</button>
     </div>
   </main>
 
-  <div id="contact" class="modal">
-    <div class="modal-content">
-      <button id="close" class="close-btn" type="button" aria-label="Close modal">&times;</button>
+  <div id="contactModal">
+    <div id="modalContent">
+      <button id="closeModalBtn" type="button" aria-label="Close modal">&times;</button>
       <h2>Contact Me</h2>
       <form id="contactForm" novalidate>
         <div class="form-group">
@@ -154,8 +152,8 @@
           <small class="error-msg" id="phoneError"></small>
         </div>
 
-        <button type="submit" class="submit-btn">Send Message</button>
-        <p class="form-success" id="formSuccess"></p>
+        <button type="submit" id="submitBtn">Send Message</button>
+        <p id="formSuccess"></p>
       </form>
     </div>
   </div>
